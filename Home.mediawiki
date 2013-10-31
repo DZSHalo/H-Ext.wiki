@@ -1,0 +1,32 @@
+For more information about developing a plugin, please visit [https://github.com/DZSHalo/H-Ext/wiki/Home  Add-on API section].
+
+[[Commands|For list of commands, use this whole sentence link for time being.]]
+
+== System Requirement ==
+
+{|
+! Requirement !! Minimum !! Recommended !! Confirmed?
+|-
+| Operating System || Windows XP SP1 / Windows Server 2003 SP1 || Windows XP SP1 or higher / Windows Server 2003 SP1 or higher || YES
+|-
+| Processor || 733MHz || 1.4GHz or higher || Unknown, not tested yet.
+|-
+| Memory (RAM) || 128 MB + 10 MB or more || 128 MB + 50 MB or more (for plugin spaces to use) || YES
+|-
+| Screen Resolution || 800x640 || 800x640 or higher || YES
+|-
+| Graphic Card || 32MB || 32MB or more || Unknown, not tested yet.
+|-
+| DirectX || None (dedicated server) || 9.0c (client requirement) || YES
+|}
+
+== Compatibility for Halo ==
+{|
+! H-Ext Version !! Halo Trial !! Halo PC !! Halo CE !! Halo OS
+|-
+| <nowiki>(DZS OS SAPP)</nowiki><br/><pre>0.1.0 - 0.1.4</pre> || --- || --- || 1.09 Dedi || Unknown
+|-
+| (S-Ext)<br/><pre>0.2.0 - 0.4.2.2</pre> || --- || --- || <pre>1.00, 1.07-1.09 Dedi</pre> || 3.x '''(Please note the map commands will not work correctly for yelo maps, use the native halo command as a workaround)'''
+|-
+| (H-Ext)<br/><pre>0.5.0 - ?</pre> || ALL || ALL || ALL || 3.x '''(We do not "support" Open Sauce's third-party integrations as we will be appending the hooks to allow other developers to create their own instead of third-party integrations if they preferred so. Or other Halo users do not want this included with their Halo installion.)'''
+|}
