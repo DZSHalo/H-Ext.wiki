@@ -1,0 +1,122 @@
+'''NOTICE: Before start complaining about missing commands not listed. This is due forgotten append to the H-Ext and/or haven't re-checked again.
+=== Keys ===
+{|
+! Symbol !! Description
+|-
+| () || Required field(s)
+|-
+| [] || Optional field(s)
+|-
+| boolean || Use “1″ or “0″, “true” or “false”, or “on”, or “off” without the quote. '''(Is not case sensitive.)'''
+|-
+| pl_exp (player_expression) || Can use any player's prefix names or a nickname stored in the database match. (See the table below for more details, '''is not case sensitive'''.)
+|-
+| string || "String" is actually means any letters numbers, symbols, etc can be type in.
+|-
+| index ID || Exactly from the database's auto increment built-in per table.
+|}
+
+=== Player Expression Support ===
+{|
+! Expression !! Description
+|-
+| <nowiki>*Alan*</nowiki> || Matches all players with Alan in name.
+|-
+| me || Matches player who is executing command. (Officially support as of 0.4.2.1 and higher, sorry for this missing feature.)
+|-
+| rt / red / Red || Matches all players on red team.
+|-
+| bt / blue / Blue || Matches all players on blue team.
+|-
+| [number] || Matches player with given number(from pl command).
+|}
+
+=== General ===
+{|
+! Command !! Min Arg !! Max Arg !! Description
+|-
+| ext_about || 1 || 1 || To see information about the H-Ext.
+|-
+| ext_addon_list<pre>[page_number]</pre> || 1 || 2 || To list of all active plugins.
+|-
+| ext_addon_load<pre>(file_name)</pre> || 2 || 2 || Load a plugin file into Halo's memory.
+|-
+| ext_addon_unload<pre>(file_name)</pre>  || 2 || 2 || Unload a plugin file from Halo's memory.
+|-
+| ext_addon_unload_all || 1 || 1 || Unload all of the active plugins from Halo's memory.
+|}
+
+=== Admin Relative ===
+
+{|
+! Command !! Min Arg !! Max Arg !! Description
+|-
+| ext_admin_add <pre>(player_express/CDHash) (username) (password)
+(level) [remote] [temp_pass_force]</pre>|| 5 || 7 || Permit hoster and/or higher level administrator with access to add administrator to the list.
+|-
+| ext_admin_del <pre>(index ID / username)</pre> || 2 || 2 || Ability to remove an administrator from the list permanently.
+|-
+| ext_admin_list <pre>[page_number]</pre>|| 1 || 2 || List of all admins stored in the database. (Finally supportive!)
+|-
+| ext_admin_login <pre>(username:string) (password:string)</pre> || 3 || 3 || This allows the administrators to login just in case if the system does not recognize or not match the required qualification to recognize an administrator in-game.
+|-
+| ext_admin_online || 1 || 1 || List of all admins online. (ingame only, remote will be support later)
+|-
+| ext_admin_password_change <pre>(current_password:string) (new_password:string)</pre> || 3 || 3 || Gives the opportunity for any level administrator to change their own password, even temporary password.
+|-
+| ext_admin_requirement <pre>(login:boolean) (IP_Address:boolean) (IP_Port:boolean)</pre> || 4 || 4 || To enforce match requirement against the administrator list to determine is authorized or not.
+|-
+| ext_admin_requirement_login <pre>(IP_Address:boolean) (IP_Port:boolean)</pre> || 3 || 3 || Given administrator login enforcement to included the verify check security (the higher it is, the more chance administrator unable to login).
+|-
+| ext_admin_sync || 1 || 1 || Allow the administrator to sync their IP Address and IP Port into the administrator list (similar to update)
+|-
+| ext_admin_unlimit_level <pre>[0-9999]</pre> || 1 || 2 || To permit specific level and above to access every commands. (Default: 9999)
+|-
+| ext_admin_update <pre>(index ID / username)
+(user / pass / level / ip / port / remote / temp_pass / hash)
+(your_input_here)</pre> || 4 || 4 || Ability to modify the administrator from the list.
+|-
+| ext_rcon_admin_level <pre>[-1 - 9999]</pre> || 1 || 2 || Permit admins to use the rcon execute restriction. (Default: -1)
+|-
+| ext_rcon_admin_pass_enable <pre>[boolean]</pre> || 1 || 2 || To permit the admins to use their own password to execute the rcon command. (Default: true)
+|-
+| ext_rcon_pass_bad_disable <pre>[boolean]</pre> || 1 || 2 || If the password is wrong, it will return "bad password". As for extra protection, can enforce to "password is disabled" message return. (Default: false)
+|-
+| ext_ban <pre>(pl_exp / IP address / CD key hash)
+[#sec] [#min] [#hr] [#day] [#mon] [#yr]</pre> || 2 || 7 || To ban player's CD key hash and/or IP Address from joining the server. (New feature!)
+|-
+| ext_banlist <pre>[page_number]</pre> || 1 || 2 || List of bans from the database. (New feature!)
+|-
+| ext_unban <pre>(index ID)</pre> || 2 || 2 || Unban an index ID from the database. (New feature!)
+|-
+| ext_kick <pre>(pl_exp)</pre> || 2 || 2 || Kick the player out of the server.
+|-
+| ext_func_alias <pre>(func_name)</pre> || 2 || 2 || To see shorter name(s) for the function.
+|-
+| ext_func_alias_add <pre>(func_name) (alias_name)</pre> || 3 || 3 || Add a shorter name for the function.
+|-
+| ext_func_alias_del <pre>(func_name) (alias_name)</pre> || 3 || 3 || Delete a shorter name from the function.
+|}
+
+=== Player Relative ===
+{|
+! Command !! Min Arg !! Max Arg !! Description
+|-
+| ext_player_ips <pre>(pl_exp) [page_number]</pre> || 2 || 3 || View list of IP address(es) used by same CD key.
+|-
+| ext_player_kill <pre>(pl_exp)</pre> || 2 || 2 || Kill a player <strike>with optional re-spawn timer</strike>. (Will update in next release to include missing optional.)
+|-
+| ext_player_mute <pre>(pl_exp) [boolean]</pre> || 2 || 3 || Block player from using chat.
+|-
+| ext_player_names <pre>(pl_exp) [page_number]</pre> || 2 || 3 || View list of name(s) used by same CD key.
+|-
+| ext_player_nickname <pre>(pl_exp) (nick_name)</pre> || 3 || 3 || Add nickname to player's CD key and IP address.
+|-
+| ext_player_ports <pre>(pl_exp) [page_number]</pre> || 2 || 3 || View list of port(s) used by same CD key.
+|}
+=== For Dedicated Server Commands Only ===
+{|
+! Command !! Min Arg !! Max Arg !! Description
+|-
+| ext_server_status_repeat <pre>[boolean]</pre> || 1 || 2 || To either show or hide the server status repeat on the console. (The tester requested for this feature.)
+|}
