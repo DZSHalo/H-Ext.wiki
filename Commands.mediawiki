@@ -46,7 +46,7 @@
 | ext_addon_unload_all || 1 || 1 || Unload all of the active plugins from Halo's memory.
 |}
 
-=== Admin Relative ===
+=== Admin Relative (Some are moved to Server Commands Add-on) ===
 
 {|
 ! Command !! Min Arg !! Max Arg !! Description
@@ -98,7 +98,7 @@
 | ext_func_alias_del <pre>(func_name) (alias_name)</pre> || 3 || 3 || Delete a shorter name from the function.
 |}
 
-=== Player Relative ===
+=== Player Relative (Moved to Server Commands Add-on) ===
 {|
 ! Command !! Min Arg !! Max Arg !! Description
 |-
@@ -114,7 +114,7 @@
 |-
 | ext_player_ports <pre>(pl_exp) [page_number]</pre> || 2 || 3 || View list of port(s) used by same CD key.
 |}
-=== For Dedicated Server Commands Only ===
+=== For Dedicated Server Commands Only (Moved to Server Commands Add-on) ===
 {|
 ! Command !! Min Arg !! Max Arg !! Description
 |-
