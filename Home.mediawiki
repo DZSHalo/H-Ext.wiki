@@ -23,14 +23,17 @@ H-Ext current version: [http://addon.halo.dangerzonestudio.com/halo-extension/h-
 |}
 
 == Compatibility for Halo ==
-{|
+{|width:800px
 ! H-Ext Version !! Halo Trial !! Halo PC !! Halo CE !! Halo OS
 |-
 | <nowiki>(DZS OS SAPP)</nowiki><br/><pre>0.1.0 - 0.1.4</pre> || --- || --- || 1.09 Dedi || Unknown
 |-
-| (S-Ext)<br/><pre>0.2.0 - 0.4.2.2</pre> || --- || --- || <pre>1.00, 1.07-1.09 Dedi</pre> || 3.x '''(Please note the map commands will not work correctly for yelo maps, use the native halo command as a workaround)'''
+| (S-Ext)<br/><pre>0.2.0 - 0.4.2.2</pre> || --- || --- || <pre>1.00, 1.07-1.09 Dedi</pre> || 3.x <nowiki>*</nowiki>
 |-
-| (H-Ext)<br/><pre>0.5.0 - 0.5.1.2</pre> || ALL || <pre>v1.00 - v1.09</pre> || <pre>v1.00 - v1.09</pre> || 3.x '''(We do not "support" Open Sauce's third-party integrations as we will be appending the hooks to allow other developers to create their own instead of third-party integrations if they preferred so. Or other Halo users do not want this included with their Halo installion.)'''
+| (H-Ext)<br/><pre>0.5.0 - 0.5.1.2</pre> || ALL || <pre>v1.00 - v1.09</pre> || <pre>v1.00 - v1.09</pre> || 3.x <nowiki>**</nowiki>
 |-
-| (H-Ext)<br/><pre>0.5.2.2 - ?</pre> || ALL || ALL || ALL || 3.x '''(We do not "support" Open Sauce's third-party integrations as we will be appending the hooks to allow other developers to create their own instead of third-party integrations if they preferred so. Or other Halo users do not want this included with their Halo installion.)'''
+| (H-Ext)<br/><pre>0.5.2.2 - ?</pre> || ALL || ALL || ALL || 3.x <nowiki>**</nowiki>
 |}
+<nowiki>*</nowiki> '''(Please note the map commands will not work correctly for yelo maps, use the native halo command as a workaround)'''
+
+<nowiki>**</nowiki> '''(We do not "support" Open Sauce's third-party integrations as we will be appending the hooks to allow other developers to create their own instead of third-party integrations if they preferred so. Or other Halo users do not want this included with their Halo installion.)'''
