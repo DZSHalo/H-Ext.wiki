@@ -4,6 +4,8 @@ H-Ext current version: [http://addon.halo.dangerzonestudio.com/halo-extension/h-
 
 [[Commands|For list of commands, use this whole sentence link for time being.]]
 
+Wondering what does sync and doesn't sync with clients? Please view this [[Halo Netcode|Halo Netcode]] page for more information.
+
 == System Requirement ==
 
 {|
