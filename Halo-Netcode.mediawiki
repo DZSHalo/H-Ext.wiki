@@ -22,36 +22,36 @@ Keep in reminder, the listed below are ''just'' for halo management only. We wil
 {|
 ! function !! Sync? !! Comment
 |-
-| created || Player: YES<br/>
-AI: PARTIAL<br/>
-Scenery: PARTIAL<br/>
-Vehicle: YES<br/>
-Weapon: YES<br/>
-Gametype Object: YES
+| created || <pre>Player: YES
+AI: PARTIAL
+Scenery: PARTIAL
+Vehicle: YES
+Weapon: YES
+Gametype Object: YES</pre>
 | Has not verified for AI and Scenery.
 |-
-| deleted || Player: PARTIAL<br/>
-AI: NO<br/>
-Scenery: NO<br/>
-Vehicle: YES<br/>
-Weapon: YES<br/>
-Gametype Object: YES
+| deleted || <pre>Player: PARTIAL
+AI: NO
+Scenery: NO
+Vehicle: YES
+Weapon: YES
+Gametype Object: YES</pre>
 | Has not verified for AI and Scenery.
 |-
-| update || Player: YES<br/>
-AI: NO<br/>
-Scenery: NO<br/>
-Vehicle: YES<br/>
-Weapon: YES<br/>
-Gametype Object: YES
+| update || <pre>Player: YES
+AI: NO
+Scenery: NO
+Vehicle: YES
+Weapon: YES
+Gametype Object: YES</pre>
 | Some claim players are able to warp around the map.
 |-
-| camouflage || Player: YES<br/>
-AI: NO<br/>
-Scenery: NO<br/>
-Vehicle: NO<br/>
-Weapon: NO<br/>
-Gametype Object: NO
+| camouflage || <pre>Player: YES
+AI: NO
+Scenery: NO
+Vehicle: NO
+Weapon: NO
+Gametype Object: NO</pre>
 | Camouflage is only setup for players base on halo's code. Will need to perform separate netcode packet in order to sync.
 |}
 
