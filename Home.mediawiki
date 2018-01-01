@@ -1,3 +1,6 @@
+= !!We have been moved!! =
+Latest documentation can be found [https://dzshalo.github.io/h-ext here].
+----
 For more information about developing a plugin, please visit [https://github.com/DZSHalo/H-Ext/wiki/Home  Add-on API section].
 
 H-Ext current version: [http://addon.halo.dangerzonestudio.com/halo-extension/h-ext-download 0.5.2.2 Alpha]
